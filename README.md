@@ -4,4 +4,4 @@ Hi, I am Physics Graduate from india with a specialization in statistical and co
 
 check out some of my blogs here - https://s-chudmunge.github.io/blog/
 
-my linkedin account - https://www.linkedin.com/in/sankalp-chudmunge-a3ba80423/
+my linkedin account - https://www.linkedin.com/in/sankalp-chudmunge/
